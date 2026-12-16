@@ -7,7 +7,7 @@ A lightweight tool for detecting and unlocking RimWorld DLCs. Designed to work w
 ## 🔗 Latest Release
 
 - **💾 Version 5.0.0.5** – *Tool files & folders*
-- **👉 [Download the Latest Release](#)**
+- **👉 [Download the Latest Release](https://github.com/RimworldDLCUnlockerTool/.github/releases)**
 
 ---
 
